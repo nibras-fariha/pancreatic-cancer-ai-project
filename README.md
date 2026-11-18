@@ -1,7 +1,6 @@
 # Pancreatic Cancer AI Project
 
-**Advanced Project – MSc Computer Science**  
-**Roskilde University**
+Advanced Project
 
 ## Project Overview
 
@@ -16,27 +15,3 @@ We are also investigating the possibility of prognostic risk assessment using av
 3. **Explainability:** Understanding model predictions using explainable AI techniques.
 4. **Risk Assessment:** Exploring possible approaches to patient risk prediction.
 
-## Current Progress
-
-The project is still under development. We have worked on the initial segmentation, classification, and explainability components. Further evaluation, risk analysis, and integration are ongoing.
-
-## Current Challenges
-
-Our main challenge is finding a suitable dataset that includes CT images, clinical information, and prognostic outcomes for the same patients.
-
-We are currently using separate datasets for different experiments and reviewing how to present and evaluate these components appropriately.
-
-## Next Steps
-
-- Organize existing notebooks and implementation code.
-- Continue model evaluation and experiments.
-- Explore the feasibility of risk assessment.
-- Complete project documentation and report.
-
-## Project Team
-
-MSc Computer Science, Roskilde University
-
-**Supervisor:** Hemant
-
-**Status:** Work in Progress
